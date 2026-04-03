@@ -1,0 +1,40 @@
+name: pennywise
+description: PennyWise - Smart Savings App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  uuid: ^4.3.3
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.6
+  cloud_firestore: ^6.1.3
+  firebase_core: ^4.6.0
+  firebase_auth: ^6.2.0
+  google_sign_in: ^6.1.0
+  image_picker: ^0.8.7+5
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.10.0
+
+flutter:
+  uses-material-design: true
+
+# Configuration for flutter_launcher_icons. This will generate Android and iOS
+# launcher icons from the provided image. The image at `web/icons/Icon-192.png`
+# is used as the source; if you'd prefer a different image, replace the path.
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "web/icons/Icon-192.png"
